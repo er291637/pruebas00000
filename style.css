@@ -1,0 +1,46 @@
+:root{
+  --pink:#ff6f91;
+  --rose:#ff4f81;
+  --dark:#0b0b10;
+  --card:#0f1114;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,#020204,#0b0b10);color:#fff}
+#bg-overlay{
+  position:fixed;inset:0;pointer-events:none;
+  background:
+    radial-gradient(circle at 20% 10%, rgba(255,111,145,0.06), transparent 12%),
+    radial-gradient(circle at 80% 90%, rgba(255,79,129,0.05), transparent 12%);
+  z-index:0;
+}
+
+/* floating hearts will be added dynamically */
+.heart {
+  position:fixed;
+  width:30px;height:30px;
+  opacity:0.95;
+  transform:translate(-50%,-50%) scale(1);
+  pointer-events:none;
+  z-index:5;
+  will-change:transform,opacity;
+}
+
+.container{min-height:100%;display:flex;align-items:center;justify-content:center;padding:24px;z-index:1;position:relative}
+.card{width:100%;max-width:520px;background:linear-gradient(180deg, rgba(255,255,255,0.04), rgba(255,255,255,0.02));border-radius:20px;padding:28px;text-align:center;box-shadow:0 10px 40px rgba(0,0,0,0.6);border:1px solid rgba(255,255,255,0.03)}
+.hero{width:140px;height:140px;object-fit:contain;margin:0 auto;display:block;filter:drop-shadow(0 8px 20px rgba(0,0,0,0.6))}
+h1{font-size:28px;margin:14px 0 18px;color:var(--rose);text-shadow:0 6px 14px rgba(0,0,0,0.6)}
+.buttons{display:flex;gap:14px;justify-content:center;margin-top:8px}
+.big{padding:14px 28px;border:none;border-radius:999px;margin:0;font-size:18px;cursor:pointer;min-width:160px;backdrop-filter:blur(4px)}
+.yes{background:linear-gradient(90deg,var(--pink),#ff8aa8);color:white;box-shadow:0 10px 30px rgba(255,111,145,0.14)}
+.no{background:transparent;color:#fff;border:2px solid rgba(255,255,255,0.06)}
+.result{margin-top:20px;padding-top:12px}
+.hidden{display:none}
+.result-img{width:200px;height:200px;object-fit:contain;margin:10px auto;display:block;filter:drop-shadow(0 8px 24px rgba(0,0,0,0.6))}
+.author{font-weight:bold;color:#ffd3e0;margin-bottom:8px}
+.small{padding:8px 12px;border-radius:10px;border:none;background:#111218;color:#fff;cursor:pointer;margin:6px}
+.share-row{display:flex;gap:8px;align-items:center;justify-content:center;margin:8px;}
+.link{display:inline-block;padding:8px 12px;background:transparent;border:1px solid rgba(255,255,255,0.06);color:#fff;border-radius:8px;text-decoration:none}
+@media (max-width:420px){
+  .big{min-width:140px;font-size:16px}
+  h1{font-size:22px}
+}

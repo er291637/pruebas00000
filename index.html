@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>¿Quieres ser mi novia, Estefanny?</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="bg-overlay"></div>
+
+  <main class="container">
+    <div id="card" class="card">
+      <img id="hero" src="heart.svg" alt="Corazón" class="hero"/>
+      <h1 id="question">¿Quieres ser mi novia, Estefanny? 💖</h1>
+
+      <div class="buttons">
+        <button id="yesBtn" class="big yes">💖 Sí</button>
+        <button id="noBtn" class="big no">🚫 No</button>
+      </div>
+
+      <div id="result" class="result hidden">
+        <img id="resultImg" src="happy.svg" alt="Resultado" class="result-img"/>
+        <h2 id="resultText">¡Sabía que dirías que sí! 💘</h2>
+        <p class="author">De: Eduardo 💌</p>
+
+        <div class="share-row">
+          <button id="whatsappBtn" class="small share">Compartir en WhatsApp</button>
+          <a id="openLink" class="small link" href="#" target="_blank" rel="noopener">Abrir enlace</a>
+        </div>
+
+        <button id="retryBtn" class="small">Volver a intentar</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- confetti -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
